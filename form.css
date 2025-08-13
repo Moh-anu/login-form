@@ -1,0 +1,33 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(pink,blue);
+    background-repeat: no-repeat;
+min-height: 100vh;
+margin: 0;
+}
+
+.wrapper{
+    max-width: 600px;
+    width: 50%;
+    /* background: white; */
+    background-color: white;
+    border: 5px;
+    border-radius: 10px;
+}
+
+#heading{
+    text-align: center;
+}
+
+.input-box{
+    text-align: center;
+    justify-content: center;
+     align-items: center;
+     padding: 10px;
+}
+    button-btn:hover{
+        background-color: blue;
+        cursor: pointer;
+    }
